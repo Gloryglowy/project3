@@ -1,0 +1,114 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+ 
+  background-color: #f4f3ee;
+  background-image: radial-gradient(#d1d5db 1px, transparent 1px);
+  background-size: 20px 20px;
+  font-family: 'Space Mono', monospace;
+  margin: 0;
+  color: #000;
+}
+
+.main-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.brutalist-wrapper {
+  width: 100%;
+  max-width: 1000px;
+}
+
+.main-title {
+  font-family: 'Lexend Mega', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+ 
+  text-shadow: 4px 4px 0px #000; 
+  letter-spacing: -1px;
+}
+
+.brutalist-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  
+  border: 4px solid #000;
+ 
+  box-shadow: 10px 10px 0px #000;
+}
+
+
+.brutalist-table thead {
+  background-color: #ffde00; 
+  border-bottom: 4px solid #000;
+}
+
+.brutalist-table th {
+  padding: 20px;
+  text-align: left;
+  font-family: 'Lexend Mega', sans-serif;
+  font-weight: 700;
+  font-size: 0.9rem;
+  border-right: 3px solid #000;
+  text-transform: uppercase;
+}
+
+.brutalist-table th:last-child {
+  border-right: none;
+}
+
+.brutalist-table td {
+  padding: 18px 20px;
+  border-bottom: 3px solid #000;
+  border-right: 3px solid #000;
+  font-size: 0.95rem;
+}
+
+.brutalist-table td:last-child {
+  border-right: none;
+}
+
+.brutalist-table tr:last-child td {
+  border-bottom: none;
+}
+
+
+.day-col {
+  font-weight: 700;
+  background-color: #fdfdfd;
+}
+
+.sub-col {
+  font-weight: 400;
+}
+
+.time-col {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #444;
+}
+
+
+.brutalist-table tbody tr {
+  transition: all 0.2s ease;
+}
+
+.brutalist-table tbody tr:hover {
+  background-color: #ff90e8; 
+  transform: translate(-2px, -2px);
+  box-shadow: 4px 4px 0px #000;
+}
+
+
+.brutalist-table tbody tr:hover .day-col {
+  background-color: transparent; 
+}
